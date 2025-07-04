@@ -1,0 +1,1 @@
+console.log("What it do from LiDarryl's blog JavaScript!!")
